@@ -1,3 +1,3 @@
 # example
 first repository
-apna college se sikha raha hu
+apna college se sikha hai
